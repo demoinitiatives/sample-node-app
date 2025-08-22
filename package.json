@@ -1,0 +1,13 @@
+
+{
+  "name": "sample-node-app",
+  "version": "1.0.0",
+  "description": "A simple Node.js app that serves a static HTML page",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {}
+}
